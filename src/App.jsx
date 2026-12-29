@@ -1,15 +1,11 @@
 import Header from "./components/Header";
-import ProductCard from "./components/ProductCard";
+import ProductList from "./components/ProductList";
 
 function App() {
   return (
     <div>
       <Header />
-      <ProductCard
-        name="Ordinateur"
-        price={3500}
-        image="https://placehold.co/200x150"
-      />
+      <ProductList />
     </div>
   );
 }
